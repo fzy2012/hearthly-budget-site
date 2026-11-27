@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearthly — a household budget site for the whole family: track spending, plan monthly budgets, and save toward goals together.">
+<title>Hearthly — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#/" aria-label="Hearthly home">
+      <svg class="brand-mark" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M12 17.2C10 15.4 8.6 14.1 8.6 12.6c0-1 .8-1.8 1.7-1.8.7 0 1.3.4 1.7 1 .4-.6 1-1 1.7-1 .9 0 1.7.8 1.7 1.8 0 1.5-1.4 2.8-3.4 4.6z"/></svg>
+      <span class="brand-name">Hearthly</span>
+    </a>
+    <nav class="side-nav" aria-label="Main">
+      <a href="#/" data-nav="dashboard"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Dashboard</a>
+      <a href="#/transactions" data-nav="transactions"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><path d="M4 6h.5M4 12h.5M4 18h.5"/></svg>Transactions</a>
+      <a href="#/budgets" data-nav="budgets"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7A2.5 2.5 0 0 1 6 4.5h12"/><path d="M3.5 7v10A2.5 2.5 0 0 0 6 19.5h14.5v-13H6A2.5 2.5 0 0 0 3.5 7z"/><circle cx="16.8" cy="13" r="0.6"/></svg>Budgets</a>
+      <a href="#/reports" data-nav="reports"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12 12 3a9 9 0 1 0 9 9z"/><path d="M14.5 2.8A9 9 0 0 1 21.2 9.5H14.5z"/></svg>Reports</a>
+      <a href="#/goals" data-nav="goals"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2"/></svg>Goals</a>
+    </nav>
+    <div class="family-card">
+      <p class="family-name">The Morgan Family</p>
+      <p class="family-members">Alex, Jordan, Mia (9) and Noah (6)</p>
+      <p class="family-note">Budgeting together since 2024. Every figure on this site is kept on this device only.</p>
+    </div>
+  </aside>
+  <div class="content">
+    <main id="app" tabindex="-1"></main>
+    <footer class="site-footer">
+      <p>Hearthly keeps the family budget on this device — no account, no cloud, no tracking.</p>
+      <button class="btn btn-ghost btn-small" data-action="reset-demo">Restore the sample ledger</button>
+    </footer>
+  </div>
+</div>
+<nav class="tabbar" aria-label="Main">
+  <a href="#/" data-nav="dashboard">Dashboard</a>
+  <a href="#/transactions" data-nav="transactions">Activity</a>
+  <a href="#/budgets" data-nav="budgets">Budgets</a>
+  <a href="#/reports" data-nav="reports">Reports</a>
+  <a href="#/goals" data-nav="goals">Goals</a>
+</nav>
+<div id="modal-root"></div>
+</body>
+</html>
